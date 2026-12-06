@@ -55,7 +55,7 @@ export function Marquee() {
 const LINKS = [
   { k: "Portfolio", url: "rubbrband.com/portfolio", ok: true, what: "Nine finished films: Novig, Mutiny, Nooks, Commure, Paraform, Marble. This part works beautifully." },
   { k: "Instagram", url: "instagram.com/rubbrband", ok: false, what: "0 posts, 0 followers when I opened it on 6 Dec. A brand that sees your film and taps through finds an empty grid." },
-  { k: "X", url: "x.com/rubbrband", ok: false, what: "Opens @Rubbrband, a personal account named Benjamin Earley: two posts, both Dropbox referral links from July 2013." },
+  { k: "X", url: "x.com/rubbrband", ok: false, what: "Opens @Rubbrband, a personal account named Benjamin Earley: two posts, both Dropbox referral links from July 2013. Your real account, @rubbrbandHQ, has 1,663 followers and a pinned film at 434K views, and nothing links to it. Its last post is 21 Sep: \"New commercials dropping in October.\"" },
 ];
 
 export function Links() {
